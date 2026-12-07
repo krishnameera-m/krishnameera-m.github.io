@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krish | Data Analytics Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #243047;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #101d35;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            color: #61c7e8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #61c7e8;
+        }
+
+        .hero {
+            background: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            color: #d5e2f3;
+            font-size: 18px;
+        }
+
+        .hero .tagline {
+            color: #61c7e8;
+            margin-bottom: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #61c7e8;
+            color: #101d35;
+            padding: 12px 25px;
+            margin-top: 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        section h2 {
+            color: #172b4d;
+            font-size: 28px;
+            margin-bottom: 22px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #e1f3fa;
+            color: #14516c;
+            padding: 9px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .card h3 {
+            color: #176b8c;
+            margin-bottom: 10px;
+        }
+
+        .contact a {
+            color: #176b8c;
+            text-decoration: none;
+        }
+
+        footer {
+            background: #101d35;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            section {
+                padding: 45px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Krish.</h2>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <p class="tagline">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm Krish!</h1>
+
+        <p>Aspiring Data Analyst | Data Science Student</p>
+
+        <p>Turning data into meaningful insights.</p>
+
+        <a href="#projects" class="button">Explore My Projects</a>
+    </div>
+
+    <section id="about">
+        <h2>About Me</h2>
+
+        <div class="card">
+            <p>
+                I'm pursuing an Integrated M.Sc. in Computer Science
+                with a specialization in Data Science at
+                Mother Teresa Women's University.
+            </p>
+
+            <p>
+                I'm interested in Data Analytics, Data Science
+                and Machine Learning. I enjoy exploring datasets,
+                understanding patterns and developing
+                data-driven solutions.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <div class="card">
+            <div class="skills">
+                <span>Python</span>
+                <span>NumPy</span>
+                <span>Pandas</span>
+                <span>Matplotlib</span>
+                <span>Scikit-learn</span>
+                <span>Jupyter Notebook</span>
+                <span>GitHub</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Featured Project</h2>
+
+        <div class="card">
+            <h3>Cloud Resource Usage Analytics
+                and Resource Demand Prediction</h3>
+
+            <p><strong>Project Type:</strong> Final Year Project</p>
+
+            <p>
+                Analyzing cloud virtual machine resource usage
+                patterns and developing machine learning models
+                to predict CPU and memory demand.
+            </p>
+
+            <p><strong>Technologies:</strong>
+                Python, Pandas, NumPy, Matplotlib,
+                Scikit-learn and Jupyter Notebook.
+            </p>
+
+            <p><strong>Status:</strong> In Progress</p>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education & Training</h2>
+
+        <div class="card">
+            <h3>Education</h3>
+
+            <p>
+                M.Sc. Computer Science (Integrated) –
+                Specialization in Data Science
+            </p>
+
+            <p>Mother Teresa Women's University</p>
+            <p>Expected Graduation: April 2027</p>
+        </div>
+
+        <div class="card">
+            <h3>Training</h3>
+
+            <p>30-Day Data Analytics Master Class – Novitech</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <div class="card contact">
+            <p>
+                GitHub:
+                <a href="https://github.com/krishnameera-m"
+                   target="_blank">Visit My GitHub</a>
+            </p>
+
+            <p>
+                LinkedIn: Add your LinkedIn profile link
+            </p>
+
+            <p>
+                Email: Add your professional email
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Krish | Personal Portfolio</p>
+        <p>Built with HTML and CSS</p>
+    </footer>
+
+</body>
+</html>
